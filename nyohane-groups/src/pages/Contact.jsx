@@ -9,7 +9,7 @@ const Contact = () => {
         {
             icon: <FaPhone />,
             title: 'Téléphone',
-            details: ['+221 XX XXX XX XX'], // TODO: Replace with actual phone
+            details: ['+228 91 12 06 71'], // TODO: Replace with actual phone
         },
         {
             icon: <FaEnvelope />,
@@ -19,7 +19,7 @@ const Contact = () => {
         {
             icon: <FaMapMarkerAlt />,
             title: 'Adresse',
-            details: ['Dakar, Sénégal'], // TODO: Replace with actual address
+            details: ['Lomé, Togo'], // TODO: Replace with actual address
         },
         {
             icon: <FaClock />,
@@ -98,7 +98,7 @@ const Contact = () => {
                             <div className="map-placeholder">
                                 <FaMapMarkerAlt />
                                 <p>Carte de localisation</p>
-                                <small>Dakar, Sénégal</small>
+                                <small>Lomé, Togo</small>
                             </div>
                             {/* TODO: Add actual Google Maps embed */}
                         </div>

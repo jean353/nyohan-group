@@ -30,4 +30,4 @@ export const createContactMessage = ({ name, subject, message }) => {
  * Default WhatsApp number for N. YOHANE GROUPS
  * TODO: Replace with actual WhatsApp number (format: country code + number, e.g., 221123456789)
  */
-export const WHATSAPP_NUMBER = '221000000000'; // Replace with actual number
+export const WHATSAPP_NUMBER = '22891120671'; // Replace with actual number
