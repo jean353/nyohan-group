@@ -1,0 +1,8 @@
+.scroll-reveal {
+    will-change: opacity, transform;
+}
+
+/* Ensure elements are visible if JavaScript doesn't load */
+.scroll-reveal:not(.fade-in):not(.slide-up):not(.slide-down):not(.slide-left):not(.slide-right):not(.scale-in) {
+    opacity: 1;
+}

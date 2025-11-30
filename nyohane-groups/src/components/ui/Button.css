@@ -1,0 +1,16 @@
+.btn-icon {
+    display: inline-flex;
+    align-items: center;
+    font-size: 1.2em;
+}
+
+.btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none !important;
+}
+
+.btn:disabled:hover {
+    transform: none !important;
+    box-shadow: var(--shadow-md);
+}
